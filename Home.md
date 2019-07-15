@@ -16,6 +16,10 @@ cd /home/NORA/go/src/SSAServer
 ```sh
 tail /home/NORA/log/ssa.log
 ```
+ファイルが送られていたら。  
+```sh
+cat /home/NORA/go/src/SSAServer/testhoge
+```
 APIの仕様書は下記コマンド。  
 ```sh
 sudo systemctl restart apache2
