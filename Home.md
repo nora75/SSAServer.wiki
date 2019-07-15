@@ -12,7 +12,13 @@ cd /home/NORA/go/src/SSAServer
 ```sh
 /home/NORA/go/src/SSAServer/ssa-server &
 ```
-ログを見る場合。  
+ログを見る場合。 
+**ログの注意点**  
+下記条件で多分tar.gzで圧縮され、3つを越えたら削除される。    
+
+- 500Mを越える
+- 30日経過した
+
 ```sh
 tail /home/NORA/log/ssa.log
 ```
