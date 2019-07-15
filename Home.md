@@ -17,7 +17,7 @@ cd /home/NORA/go/src/SSAServer
 下記条件で多分tar.gzで圧縮され、3つを越えたら削除される。    
 
 - 500Mを越える
-- 30日経過した
+- 120日経過した
 
 ```sh
 tail /home/NORA/log/ssa.log
