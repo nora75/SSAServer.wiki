@@ -6,11 +6,11 @@ SSAServerプロジェクトへのアクセス権限は学校のもので既に�
 下記コマンドでサーバーの実行が可能。  
 ```sh
 cd /home/NORA/go/src/SSAServer
-./restart.sh
+./start.sh
 ```
 または  
 ```sh
-/home/NORA/go/src/SSAServer/restart.sh
+/home/NORA/go/src/SSAServer/start.sh
 ```
 ログを見る場合。 
 **ログの注意点**  
